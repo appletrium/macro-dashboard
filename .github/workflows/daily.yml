@@ -49,3 +49,12 @@ jobs:
             git commit -m "data: 클라우드 자동 수집 $(date -u +%Y-%m-%d)"
             git push
           fi
+
+      # 텔레그램으로 오늘 요약 전송. 시크릿이 없으면 notify.py가 알아서 건너뜀.
+      # 전송이 실패해도 수집·커밋 결과에는 영향 없도록 continue-on-error.
+      - name: Send Telegram summary
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 notify.py
