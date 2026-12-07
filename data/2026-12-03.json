@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "recorded_at": "2026-12-06T03:05:10",
+  "recorded_at": "2026-12-07T03:09:29",
   "indicators": {
     "vix": {
       "name": "VIX 공포지수",
@@ -32,8 +32,8 @@
       "group": 1,
       "unit": null,
       "invert": null,
-      "value": 104.921,
-      "change_pct": 0.05,
+      "value": 105.018,
+      "change_pct": 0.15,
       "period": "전일",
       "status": "ok"
     },
@@ -102,8 +102,8 @@
       "group": 2,
       "unit": null,
       "invert": null,
-      "value": 3790.5326,
-      "change_pct": 4.06,
+      "value": 3777.0073,
+      "change_pct": 3.69,
       "period": "전일",
       "status": "ok"
     },
@@ -125,8 +125,8 @@
       "group": 2,
       "unit": null,
       "invert": null,
-      "value": 1317.6398,
-      "change_pct": -0.62,
+      "value": 1315.7111,
+      "change_pct": -0.77,
       "period": "전일",
       "status": "ok"
     },
@@ -136,8 +136,8 @@
       "group": 2,
       "unit": null,
       "invert": null,
-      "value": 43676.575,
-      "change_pct": -26.43,
+      "value": 46978.605,
+      "change_pct": -20.86,
       "period": "전일",
       "status": "ok"
     },
@@ -147,8 +147,8 @@
       "group": 2,
       "unit": null,
       "invert": null,
-      "value": 1374.84,
-      "change_pct": -17.29,
+      "value": 1463.895,
+      "change_pct": -11.93,
       "period": "전일",
       "status": "ok"
     },
