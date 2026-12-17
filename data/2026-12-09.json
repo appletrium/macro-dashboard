@@ -113,9 +113,9 @@
       "group": 2,
       "unit": null,
       "invert": null,
-      "value": 84.21,
-      "change_pct": 0.75,
-      "obs_date": "2026-12-08",
+      "value": 83.93,
+      "change_pct": -0.33,
+      "obs_date": "2026-12-09",
       "period": "전일",
       "status": "ok"
     },
