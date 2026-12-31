@@ -67,10 +67,10 @@
       "group": 2,
       "unit": null,
       "invert": null,
-      "value": 7418.97,
-      "change_pct": -0.16,
-      "obs_date": "2026-12-28",
-      "period": "전주",
+      "value": 7393.4,
+      "change_pct": -0.34,
+      "obs_date": "2026-12-29",
+      "period": "전일",
       "status": "ok"
     },
     "nasdaq": {
@@ -79,10 +79,10 @@
       "group": 2,
       "unit": null,
       "invert": null,
-      "value": 25090.63,
-      "change_pct": -0.38,
-      "obs_date": "2026-12-28",
-      "period": "전주",
+      "value": 24936.33,
+      "change_pct": -0.61,
+      "obs_date": "2026-12-29",
+      "period": "전일",
       "status": "ok"
     },
     "kospi": {
@@ -113,9 +113,9 @@
       "group": 2,
       "unit": null,
       "invert": null,
-      "value": 86.64,
-      "change_pct": 2.57,
-      "obs_date": "2026-12-22",
+      "value": 80.9,
+      "change_pct": -1.84,
+      "obs_date": "2026-12-29",
       "period": "전일",
       "status": "ok"
     },
@@ -218,10 +218,10 @@
       "group": 3,
       "unit": "%",
       "invert": null,
-      "value": 4.22,
-      "change_pct": 0.0,
-      "obs_date": "2026-12-28",
-      "period": "전주",
+      "value": 4.21,
+      "change_pct": -0.24,
+      "obs_date": "2026-12-29",
+      "period": "전일",
       "status": "ok"
     },
     "fedbs": {

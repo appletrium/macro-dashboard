@@ -113,10 +113,10 @@
       "group": 2,
       "unit": null,
       "invert": null,
-      "value": 86.64,
-      "change_pct": 2.57,
-      "obs_date": "2026-12-22",
-      "period": "전일",
+      "value": 82.42,
+      "change_pct": -0.91,
+      "obs_date": "2026-12-28",
+      "period": "전주",
       "status": "ok"
     },
     "usdkrw": {
